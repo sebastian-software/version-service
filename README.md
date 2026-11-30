@@ -102,7 +102,7 @@ pnpm agent:check   # lint + format + typecheck + build + test
 
 <p align="center">
   <a href="https://oss.sebastian-software.com">
-    <img src="https://sebastian-brand.vercel.app/sebastian-software/logo-software.svg" alt="Sebastian Software" width="240" />
+    <img src="https://brand.sebastian-software.com/sebastian-software/logo-software.svg" alt="Sebastian Software" width="240" />
   </a>
 </p>
 
